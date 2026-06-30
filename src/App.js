@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <main>
+      <section className="top container">
+        <p>just a top div</p>
+      </section>
+      <section className="hero container">
+        <h1 className="hero__title">Just my first React App!</h1>
+        <p className="hero__desc">finally i learnt smth</p>
+        <button className="hero__btn">
+          <a
+            href="https://react.dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Learn!
+          </a>
+        </button>
+      </section>
+    </main>
   );
-}
+};
 
 export default App;
